@@ -97,22 +97,7 @@ flowchart TD
     H --> I[Document verified findings]
 ```
 
-## 📁 Repository Structure
 
-```text
-retail-banking-transaction-analysis-sql/
-├── README.md
-├── sql/
-│   └── Retail_Banking_Transaction_Analysis.sql
-├── data/
-│   └── README.md
-├── documentation/
-│   ├── data-dictionary.md
-│   ├── business-questions.md
-│   └── validation-notes.md
-└── screenshots/
-    └── README.md
-```
 
 ## ▶️ How to Run
 

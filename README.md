@@ -1,4 +1,6 @@
-# Retail-Banking-Transaction-Analysis-Using-SQL
+
+
+
 # 🏦 Retail Banking Transaction Analysis | SQL Project
 
 A MySQL-based data analytics project exploring retail banking customers, branches, accounts, transactions, loans, loan repayments, and card usage.

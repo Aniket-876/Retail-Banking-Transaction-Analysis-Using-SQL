@@ -7,7 +7,6 @@ A MySQL-based data analytics project exploring retail banking customers, branche
 
 **Database:** `retail_banking_analysis`  
 **SQL dialect:** MySQL  
-**Author:** Aniket Chaudhari
 
 ---
 
@@ -147,11 +146,6 @@ No result screenshots or source-data files were included with the supplied `.sql
 When executed against complete and validated data, this analysis can help banking stakeholders understand customer segments, account activity, transaction channel usage, loan exposure and repayment behaviour, and card engagement.
 
 Add quantified conclusions only after running the queries against your actual dataset.
-
-## 👨‍💻 Author
-
-**Aniket Chaudhari**  
-B.Tech Computer Science | Data Analytics
 
 **Skills:** MySQL · SQL · Relational Database Design · Joins · Aggregations · Subqueries · Date Functions · Data Analysis
 
